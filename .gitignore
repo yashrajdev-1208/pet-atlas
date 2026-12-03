@@ -1,51 +1,62 @@
 # Dependencies
 node_modules/
-*.egg-info/
-__pycache__/
-.Python
-env/
-venv/
+bower_components/
 
-# Build outputs
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
 dist/
 build/
-.next/
 out/
-*.tsbuildinfo
-
-# Environment
-.env
-.env.local
-.env.*.local
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
+coverage/
 
 # Logs
 logs/
 *.log
 npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 
-# Testing
-coverage/
-.nyc_output/
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+.temp/
+tmp/
+temp/
 
-# Uploads and media
-uploads/
-static/uploads/
-
-# Datasets (archive only, no raw download)
-archive/PetImages/
-raw_images/
-
-# Optional: archived backends (after review)
-archived/
-
-# OS
+# Operating system files
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python files, if applicable
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Deployment configuration
+.vercel/
+.netlify/
+
+# Backup files
+*.bak
+*.tmp
+*.orig
