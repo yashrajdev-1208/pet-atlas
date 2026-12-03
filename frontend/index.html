@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>PetAtlas — The Digital Life Platform for Your Pet</title>
+    <link rel="icon" type="image/svg+xml" href="public/petatlas_logo.svg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="theme-aurora">
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="ambient-orb orb-3"></div>
+      <div class="cursor-glow" id="cursorGlow"></div>
+    </div>
+
+    <div id="app">
+      <!-- NAVIGATION HEADER -->
+      <header class="app-header" id="appHeader">
+        <div class="header-container">
+          <div class="brand-group">
+            <div class="brand" title="Go to Home">
+              <img id="brandLogoImg" src="public/petatlas_logo.svg" alt="PetAtlas Logo" class="brand-logo-img" onerror="this.src='public/final_logo.png'">
+              <span class="brand-name">PetAtlas</span>
+            </div>
+            <button class="logo-upload-chip" id="uploadLogoBtn" title="Upload your custom logo">Upload Logo</button>
+            <input type="file" id="logoFileInput" accept="image/*" style="display: none;">
+          </div>
+
+          <nav class="app-nav">
+            <button class="nav-link" data-page="home">Home</button>
+            <button class="nav-link" data-page="discover">Discover</button>
+            <button class="nav-link" data-page="pets">My Pets</button>
+            <button class="nav-link" data-page="ai">Gemini Chat</button>
+            <button class="nav-link" data-page="services">Vet &amp; Maps</button>
+            <button class="nav-link" data-page="marketplace">Marketplace</button>
+            <button class="nav-link" data-page="community">Community</button>
+          </nav>
+
+          <div class="header-actions">
+            <button class="icon-btn" id="themeToggleBtn" title="Switch Interactive Background">🎨</button>
+            <button class="icon-btn" id="searchBtn" title="Search (Ctrl+K)">🔍</button>
+            <button class="icon-btn notif-btn" id="notifBtn" title="Notifications">
+              🔔
+              <span class="notif-badge" id="notifBadge">3</span>
+            </button>
+            <button class="btn btn-outline btn-small" id="headerLoginBtn" data-page="login">Sign In</button>
+            <div class="profile-avatar" id="profileBtn" title="Account &amp; Login">Y</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+
+        <!-- HOME PAGE -->
+        <div class="page" id="home-page" data-page="home">
+          <section class="hero">
+            <div class="hero-content">
+              <div class="hero-text">
+                <span class="hero-pill">✨ PetAtlas · Gemini AI, Live Vet Maps &amp; 26k+ Pet Dataset</span>
+                <h1>Everything your pet needs.</h1>
+                <p class="hero-subtitle">One intelligent platform for their entire life.</p>
+                <p class="hero-desc">Manage your pet's health, browse 25,000+ uploaded pet photos, locate real veterinary hospitals, doctors, medicine stores, and pet food shops on live maps — all in one place.</p>
+                <div class="hero-ctas">
+                  <button class="btn btn-primary" data-action="add-pet">Add Your Pet</button>
+                  <button class="btn btn-secondary" data-action="find-vets">Find Vets &amp; Stores</button>
+                  <button class="btn btn-outline" data-action="explore">Explore 25k+ Photos</button>
+                </div>
+              </div>
+              <div class="hero-image" id="heroImage"></div>
+            </div>
+          </section>
+
+          <!-- QUICK ACTION GRID -->
+          <section class="quick-actions">
+            <div class="action-card" data-page="pets">
+              <div class="action-icon">🐕</div>
+              <h3>My Pets</h3>
+              <p>Manage pet profiles</p>
+            </div>
+            <div class="action-card" data-page="ai">
+              <div class="action-icon">✨</div>
+              <h3>Gemini Chat</h3>
+              <p>Ask Google Gemini AI</p>
+            </div>
+            <div class="action-card" data-page="services">
+              <div class="action-icon">🗺️</div>
+              <h3>Vet &amp; Maps</h3>
+              <p>Hospitals, meds &amp; food</p>
+            </div>
+            <div class="action-card" data-page="marketplace">
+              <div class="action-icon">🛒</div>
+              <h3>Marketplace</h3>
+              <p>Shop for pets</p>
+            </div>
+            <div class="action-card" data-page="community">
+              <div class="action-icon">👥</div>
+              <h3>Community</h3>
+              <p>Connect with pet parents</p>
+            </div>
+            <div class="action-card" data-page="discover">
+              <div class="action-icon">📸</div>
+              <h3>Photo Datasets</h3>
+              <p>All 25,000+ pet photos</p>
+            </div>
+          </section>
+
+          <!-- FEATURED SECTION -->
+          <section class="featured-section">
+            <div class="section-header">
+              <h2>Meet Amazing Pets</h2>
+              <a href="#" class="link-primary">Explore All Datasets →</a>
+            </div>
+            <div class="pet-grid" id="featuredPets"></div>
+          </section>
+        </div>
+
+        <!-- LOGIN / REGISTER / ACCOUNT HUB PAGE -->
+        <div class="page hidden" id="login-page" data-page="login">
+          <div class="auth-wrapper">
+            <div class="auth-card">
+              <div class="auth-brand-header">
+                <img src="public/petatlas_logo.svg" alt="PetAtlas" class="auth-logo" onerror="this.src='public/final_logo.png'">
+                <div class="auth-status-row">
+                  <span class="badge-pill" id="serverModeBadge">Connecting...</span>
+                </div>
+                <h1 id="authCardTitle">Welcome to PetAtlas</h1>
+                <p class="page-subtitle" id="authCardSubtitle">Sign in or create an account to save pets, bookings, orders, and community posts.</p>
+              </div>
+
+              <div class="auth-tabs">
+                <button type="button" class="auth-tab active" data-auth-mode="login">Sign In</button>
+                <button type="button" class="auth-tab" data-auth-mode="register">Create Account</button>
+              </div>
+
+              <div id="authFeedback" class="auth-feedback hidden" role="alert"></div>
+
+              <!-- SIGN IN FORM -->
+              <form id="pageLoginForm" class="auth-form" novalidate>
+                <div class="form-group">
+                  <label for="pageLoginEmail">Email Address</label>
+                  <input type="email" id="pageLoginEmail" class="form-control" value="yash@petatlas.local" autocomplete="email" required placeholder="you@petatlas.local">
+                </div>
+                <div class="form-group">
+                  <label for="pageLoginPassword">Password</label>
+                  <div class="password-field">
+                    <input type="password" id="pageLoginPassword" class="form-control" value="password123" autocomplete="current-password" required placeholder="Enter your password">
+                    <button type="button" class="password-toggle" data-toggle-pwd="pageLoginPassword" aria-label="Show password" title="Show/Hide Password">👁️</button>
+                  </div>
+                </div>
+                <div class="auth-actions-stack">
+                  <button type="submit" class="btn btn-primary" id="loginSubmitBtn" style="width: 100%;">Sign In to PetAtlas</button>
+                  <button type="button" class="btn btn-outline" id="demoLoginBtn" style="width: 100%;">⚡ Quick Demo Sign In (Yash)</button>
+                </div>
+                <p class="auth-hint">Demo account: <code>yash@petatlas.local</code> / <code>password123</code></p>
+              </form>
+
+              <!-- REGISTER FORM -->
+              <form id="pageRegisterForm" class="auth-form hidden" novalidate>
+                <div class="form-group">
+                  <label for="pageRegName">Full Name</label>
+                  <input type="text" id="pageRegName" class="form-control" placeholder="e.g., Alex Morgan" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="pageRegEmail">Email Address</label>
+                  <input type="email" id="pageRegEmail" class="form-control" placeholder="you@example.com" autocomplete="email" required>
+                </div>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="pageRegRole">Account Role</label>
+                    <select id="pageRegRole" class="form-control">
+                      <option value="owner">Pet Owner</option>
+                      <option value="vet">Veterinarian</option>
+                      <option value="breeder">Breeder</option>
+                      <option value="shop">Pet Shop / Pharmacy</option>
+                      <option value="shelter">Adoption Shelter</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="pageRegPhone">Phone (Optional)</label>
+                    <input type="tel" id="pageRegPhone" class="form-control" placeholder="+1 555-0199" autocomplete="tel">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="pageRegPassword">Password (min 6 chars)</label>
+                  <div class="password-field">
+                    <input type="password" id="pageRegPassword" class="form-control" minlength="6" placeholder="Create a strong password" autocomplete="new-password" required>
+                    <button type="button" class="password-toggle" data-toggle-pwd="pageRegPassword" aria-label="Show password" title="Show/Hide Password">👁️</button>
+                  </div>
+                  <div class="pwd-strength-wrap" id="pwdStrengthWrap">
+                    <div class="pwd-strength-track"><div class="pwd-strength-bar" id="pwdStrengthBar"></div></div>
+                    <span class="pwd-strength-label" id="pwdStrengthLabel">Enter at least 6 characters</span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="pageRegConfirmPassword">Confirm Password</label>
+                  <div class="password-field">
+                    <input type="password" id="pageRegConfirmPassword" class="form-control" minlength="6" placeholder="Re-enter password" autocomplete="new-password" required>
+                    <button type="button" class="password-toggle" data-toggle-pwd="pageRegConfirmPassword" aria-label="Show password" title="Show/Hide Password">👁️</button>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary" id="registerSubmitBtn" style="width: 100%;">Create Account</button>
+              </form>
+
+              <div id="authSignedInBox" class="auth-signed-in hidden"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DASHBOARD / MY PETS -->
+        <div class="page hidden" id="pets-page" data-page="pets">
+          <div class="page-header">
+            <h1>Good morning, Yash</h1>
+            <p class="page-subtitle">How is your pet doing today?</p>
+          </div>
+
+          <div class="dashboard-layout">
+            <div class="pet-card-primary" id="petCardPrimary"></div>
+            <div class="wellness-grid" id="wellnessGrid"></div>
+
+            <div class="dashboard-section">
+              <h3 class="section-title">Quick Actions</h3>
+              <div class="action-grid">
+                <button class="action-btn">
+                  <span class="icon">📸</span>
+                  <span>Log Activity</span>
+                </button>
+                <button class="action-btn">
+                  <span class="icon">🩺</span>
+                  <span>Health Check</span>
+                </button>
+                <button class="action-btn">
+                  <span class="icon">💊</span>
+                  <span>Medication</span>
+                </button>
+                <button class="action-btn">
+                  <span class="icon">📅</span>
+                  <span>Appointments</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="dashboard-section">
+              <div class="section-header">
+                <h3 class="section-title">Your Pets</h3>
+                <button class="btn-small">+ Add Pet</button>
+              </div>
+              <div class="pet-grid-compact" id="otherPets"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PET PROFILE PAGE -->
+        <div class="page hidden" id="profile-page" data-page="profile">
+          <div class="profile-hero" id="profileHero"></div>
+
+          <div class="profile-tabs">
+            <button class="tab-btn active" data-tab="overview">Overview</button>
+            <button class="tab-btn" data-tab="health">Health</button>
+            <button class="tab-btn" data-tab="behaviour">Behaviour</button>
+            <button class="tab-btn" data-tab="nutrition">Nutrition</button>
+            <button class="tab-btn" data-tab="activity">Activity</button>
+            <button class="tab-btn" data-tab="records">Records</button>
+          </div>
+
+          <div class="tab-content">
+            <div id="tab-overview" class="tab-pane active"></div>
+            <div id="tab-health" class="tab-pane hidden"></div>
+            <div id="tab-behaviour" class="tab-pane hidden"></div>
+            <div id="tab-nutrition" class="tab-pane hidden"></div>
+            <div id="tab-activity" class="tab-pane hidden"></div>
+            <div id="tab-records" class="tab-pane hidden"></div>
+          </div>
+        </div>
+
+        <!-- PETATLAS GOOGLE GEMINI CHATBOT PAGE -->
+        <div class="page hidden" id="ai-page" data-page="ai">
+          <div class="page-header">
+            <h1>PetAtlas Gemini Assistant</h1>
+            <p class="page-subtitle">Chat with Google Gemini LLM about nutrition, symptoms, training, breeds, or upload a photo for visual pet insights.</p>
+          </div>
+
+          <div class="chat-shell" id="geminiChatShell">
+            <div class="chat-topbar">
+              <div class="chat-topbar-left">
+                <span class="badge-pill" id="geminiStatusBadge">✨ PetAtlas Assistant</span>
+                <span class="badge-pill chat-pet-pill" id="chatPetBadge">🐾 Active Pet: Buddy</span>
+              </div>
+              <div class="chat-topbar-actions">
+                <button type="button" class="btn btn-secondary btn-small" id="clearChatBtn">🗑️ Clear Chat</button>
+              </div>
+            </div>
+
+            <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+            <div class="chat-prompts" id="chatPromptChips">
+              <button type="button" class="chat-chip" data-prompt="What is the ideal daily feeding and exercise routine for my pet?">🥗 Daily Diet &amp; Exercise</button>
+              <button type="button" class="chat-chip" data-prompt="My dog has mild sneezing and lower energy since yesterday. What should I monitor and when should I see a vet?">🩺 Symptom Guidance</button>
+              <button type="button" class="chat-chip" data-prompt="Check these dog treat ingredients for safety: Salmon, Oats, Brown Rice, Garlic powder.">🔍 Ingredient Safety Check</button>
+              <button type="button" class="chat-chip" data-prompt="Give me 5 positive-reinforcement tips for leash pulling.">🐕 Training Tips</button>
+            </div>
+
+            <div id="chatImagePreviewBar" class="chat-attach-preview hidden"></div>
+
+            <form id="geminiChatForm" class="chat-composer">
+              <input type="file" id="chatImageInput" accept="image/*" style="display: none;">
+              <button type="button" class="icon-btn chat-attach-btn" id="chatAttachBtn" title="Attach a pet or food photo for Gemini Vision">📎</button>
+              <input type="text" id="chatInput" class="form-control chat-input" placeholder="Ask PetAtlas Gemini anything about your pet (or attach a photo)..." autocomplete="off">
+              <button type="submit" class="btn btn-primary" id="chatSendBtn">Send ✨</button>
+            </form>
+          </div>
+
+          <div class="ai-disclaimer" style="margin-top: 20px;">
+            <strong>Note:</strong> PetAtlas Gemini Assistant provides informational guidance and does not replace professional veterinary diagnosis. Always consult a licensed veterinarian for medical emergencies.
+          </div>
+        </div>
+
+        <!-- SERVICES & LIVE GOOGLE MAPS / VET FINDER PAGE -->
+        <div class="page hidden" id="services-page" data-page="services">
+          <div class="page-header">
+            <h1>Live Veterinary Hospitals, Medicine &amp; Pet Food Map</h1>
+            <p class="page-subtitle">Enter any city or state (e.g., "Austin, TX", "Mumbai, Maharashtra", "Chicago, IL", "Bengaluru") to locate real local veterinary hospitals, clinics, pharmacies, and pet food stores with street addresses and phone numbers.</p>
+          </div>
+
+          <div class="services-filters">
+            <input type="text" class="filter-input" id="citySearchInput" placeholder="Enter any city or state (e.g., Austin, TX or Delhi, India)" value="Austin, TX">
+            <select class="filter-select" id="placeCategorySelect">
+              <option value="all">All (Vets, Medicine &amp; Food)</option>
+              <option value="veterinary">Veterinary Hospitals &amp; Doctors</option>
+              <option value="pharmacy">Medicine Stores / Pharmacies</option>
+              <option value="pet_store">Pet Food &amp; Supplies Stores</option>
+            </select>
+            <button class="btn btn-primary" id="searchPlacesBtn">Find Real Places</button>
+            <button class="btn btn-outline" id="useMyLocationBtn">📍 Use My Location</button>
+          </div>
+
+          <!-- MAP CONTROLS & CONTAINER -->
+          <div class="map-section">
+            <div class="map-toolbar">
+              <div id="mapStatusText" class="map-status">Search any city or state to view live local hospitals, doctors, pharmacies, and pet food stores.</div>
+              <div class="map-mode-switch">
+                <button class="filter-tag active" id="interactiveMapModeBtn">Interactive Street Pins</button>
+                <button class="filter-tag" id="googleMapModeBtn">Google Maps View</button>
+              </div>
+            </div>
+
+            <div class="map-legend">
+              <span><i class="legend-dot dot-center"></i> You / City Center</span>
+              <span><i class="legend-dot dot-vet"></i> Veterinary Hospitals &amp; Doctors</span>
+              <span><i class="legend-dot dot-pharmacy"></i> Medicine Stores / Pharmacies</span>
+              <span><i class="legend-dot dot-food"></i> Pet Food &amp; Supplies</span>
+            </div>
+
+            <div id="leafletMapBox" class="map-canvas"></div>
+            <iframe id="googleMapFrame" class="map-canvas hidden" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps Veterinary &amp; Pet Store View"></iframe>
+          </div>
+
+          <div class="services-grid" id="servicesGrid"></div>
+        </div>
+
+        <!-- MARKETPLACE PAGE -->
+        <div class="page hidden" id="marketplace-page" data-page="marketplace">
+          <div class="page-header">
+            <h1>Pet Marketplace</h1>
+            <p class="page-subtitle">Everything your pet needs — backed by live cart, quantity controls &amp; order checkout</p>
+          </div>
+
+          <div class="marketplace-toolbar">
+            <div class="marketplace-filters">
+              <button class="filter-tag active">All</button>
+              <button class="filter-tag">Food</button>
+              <button class="filter-tag">Toys</button>
+              <button class="filter-tag">Beds</button>
+              <button class="filter-tag">Grooming</button>
+              <button class="filter-tag">Training</button>
+            </div>
+            <div class="marketplace-controls">
+              <input type="text" id="marketSearchInput" class="form-control" placeholder="Search products..." style="width: 190px;">
+              <select id="marketSortSelect" class="form-control" style="width: 165px;">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+              <button class="btn btn-outline" id="cartSummaryBtn">🛒 Cart (0)</button>
+            </div>
+          </div>
+
+          <div class="product-grid" id="productsGrid"></div>
+        </div>
+
+        <!-- COMMUNITY PAGE -->
+        <div class="page hidden" id="community-page" data-page="community">
+          <div class="page-header">
+            <h1>Pet Community</h1>
+            <p class="page-subtitle">Connect with other pet parents</p>
+          </div>
+
+          <div class="community-section">
+            <button class="btn btn-primary" id="newPostBtn">Share Your Pet</button>
+          </div>
+
+          <div class="feed" id="communityFeed"></div>
+        </div>
+
+        <!-- DISCOVER & ALL UPLOADED DATASETS PAGE -->
+        <div class="page hidden" id="discover-page" data-page="discover">
+          <div class="page-header">
+            <h1>Discover &amp; Uploaded Pet Photo Datasets</h1>
+            <p class="page-subtitle">Browse all uploaded dog &amp; cat datasets (25,000+ photos), breed profiles, adoption listings, and breeding guides.</p>
+          </div>
+
+          <div class="discover-tabs">
+            <button class="discover-tab active" data-discover="datasets">All Photo Datasets</button>
+            <button class="discover-tab" data-discover="breeds">Breeds Directory</button>
+            <button class="discover-tab" data-discover="adoption">Adoption</button>
+            <button class="discover-tab" data-discover="breeding">Breeding</button>
+          </div>
+
+          <div class="discover-content" id="discoverContent"></div>
+        </div>
+
+      </main>
+
+      <!-- MOBILE BOTTOM NAV -->
+      <nav class="mobile-nav">
+        <button class="mobile-nav-item" data-page="home">
+          <span class="icon">🏠</span>
+          <span class="label">Home</span>
+        </button>
+        <button class="mobile-nav-item" data-page="discover">
+          <span class="icon">📸</span>
+          <span class="label">Datasets</span>
+        </button>
+        <button class="mobile-nav-item" data-page="services">
+          <span class="icon">🗺️</span>
+          <span class="label">Maps</span>
+        </button>
+        <button class="mobile-nav-item" data-page="marketplace">
+          <span class="icon">🛒</span>
+          <span class="label">Shop</span>
+        </button>
+        <button class="mobile-nav-item" data-page="login">
+          <span class="icon">👤</span>
+          <span class="label">Login</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- MODAL & TOAST CONTAINERS -->
+    <div id="appModal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+    <div id="toastContainer" class="toast-container"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="src/app.js" defer></script>
+  </body>
+</html>

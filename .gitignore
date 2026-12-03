@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+*.egg-info/
+__pycache__/
+.Python
+env/
+venv/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Uploads and media
+uploads/
+static/uploads/
+
+# Datasets (archive only, no raw download)
+archive/PetImages/
+raw_images/
+
+# Optional: archived backends (after review)
+archived/
+
+# OS
+.DS_Store
+Thumbs.db

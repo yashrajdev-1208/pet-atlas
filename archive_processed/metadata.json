@@ -1,0 +1,902 @@
+[
+    {
+        "id": "arch_1",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/11279.jpg",
+        "image_path": "archive_processed/dogs/unclassified/11279.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/11279_thumb.jpg",
+        "name": "Rescue #1",
+        "price": 12690,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_2",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/10771.jpg",
+        "image_path": "archive_processed/dogs/unclassified/10771.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/10771_thumb.jpg",
+        "name": "Rescue #2",
+        "price": 8889,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_3",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/4901.jpg",
+        "image_path": "archive_processed/dogs/unclassified/4901.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/4901_thumb.jpg",
+        "name": "Rescue #3",
+        "price": 10985,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_4",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/5866.jpg",
+        "image_path": "archive_processed/dogs/unclassified/5866.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/5866_thumb.jpg",
+        "name": "Rescue #4",
+        "price": 6092,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_5",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/11656.jpg",
+        "image_path": "archive_processed/dogs/unclassified/11656.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/11656_thumb.jpg",
+        "name": "Rescue #5",
+        "price": 9636,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_6",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/6276.jpg",
+        "image_path": "archive_processed/dogs/unclassified/6276.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/6276_thumb.jpg",
+        "name": "Rescue #6",
+        "price": 9955,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_7",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/3185.jpg",
+        "image_path": "archive_processed/dogs/unclassified/3185.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/3185_thumb.jpg",
+        "name": "Rescue #7",
+        "price": 3852,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_8",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/8656.jpg",
+        "image_path": "archive_processed/dogs/unclassified/8656.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/8656_thumb.jpg",
+        "name": "Rescue #8",
+        "price": 11845,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_9",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/8306.jpg",
+        "image_path": "archive_processed/dogs/unclassified/8306.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/8306_thumb.jpg",
+        "name": "Rescue #9",
+        "price": 12011,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_10",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/11060.jpg",
+        "image_path": "archive_processed/dogs/unclassified/11060.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/11060_thumb.jpg",
+        "name": "Rescue #10",
+        "price": 9488,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_11",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/8076.jpg",
+        "image_path": "archive_processed/dogs/unclassified/8076.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/8076_thumb.jpg",
+        "name": "Rescue #11",
+        "price": 5018,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_12",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/10934.jpg",
+        "image_path": "archive_processed/dogs/unclassified/10934.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/10934_thumb.jpg",
+        "name": "Rescue #12",
+        "price": 6985,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_13",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/4016.jpg",
+        "image_path": "archive_processed/dogs/unclassified/4016.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/4016_thumb.jpg",
+        "name": "Rescue #13",
+        "price": 6881,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_14",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/3178.jpg",
+        "image_path": "archive_processed/dogs/unclassified/3178.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/3178_thumb.jpg",
+        "name": "Rescue #14",
+        "price": 8546,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_15",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/2586.jpg",
+        "image_path": "archive_processed/dogs/unclassified/2586.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/2586_thumb.jpg",
+        "name": "Rescue #15",
+        "price": 11960,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_16",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/8169.jpg",
+        "image_path": "archive_processed/dogs/unclassified/8169.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/8169_thumb.jpg",
+        "name": "Rescue #16",
+        "price": 13766,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_17",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/972.jpg",
+        "image_path": "archive_processed/dogs/unclassified/972.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/972_thumb.jpg",
+        "name": "Rescue #17",
+        "price": 9424,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_18",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/6764.jpg",
+        "image_path": "archive_processed/dogs/unclassified/6764.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/6764_thumb.jpg",
+        "name": "Rescue #18",
+        "price": 11065,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_19",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/15.jpg",
+        "image_path": "archive_processed/dogs/unclassified/15.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/15_thumb.jpg",
+        "name": "Rescue #19",
+        "price": 7066,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_20",
+        "species": "Dog",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Dog/1644.jpg",
+        "image_path": "archive_processed/dogs/unclassified/1644.jpg",
+        "thumbnail_path": "archive_processed/dogs/unclassified/1644_thumb.jpg",
+        "name": "Rescue #20",
+        "price": 13135,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_21",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/6245.jpg",
+        "image_path": "archive_processed/cats/unclassified/6245.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/6245_thumb.jpg",
+        "name": "Rescue #21",
+        "price": 6419,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_22",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/8409.jpg",
+        "image_path": "archive_processed/cats/unclassified/8409.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/8409_thumb.jpg",
+        "name": "Rescue #22",
+        "price": 10298,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_23",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/1011.jpg",
+        "image_path": "archive_processed/cats/unclassified/1011.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/1011_thumb.jpg",
+        "name": "Rescue #23",
+        "price": 4560,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_24",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/2022.jpg",
+        "image_path": "archive_processed/cats/unclassified/2022.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/2022_thumb.jpg",
+        "name": "Rescue #24",
+        "price": 13481,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_25",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/9365.jpg",
+        "image_path": "archive_processed/cats/unclassified/9365.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/9365_thumb.jpg",
+        "name": "Rescue #25",
+        "price": 11310,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_26",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/320.jpg",
+        "image_path": "archive_processed/cats/unclassified/320.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/320_thumb.jpg",
+        "name": "Rescue #26",
+        "price": 5316,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_27",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/4333.jpg",
+        "image_path": "archive_processed/cats/unclassified/4333.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/4333_thumb.jpg",
+        "name": "Rescue #27",
+        "price": 10970,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_28",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/10943.jpg",
+        "image_path": "archive_processed/cats/unclassified/10943.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/10943_thumb.jpg",
+        "name": "Rescue #28",
+        "price": 14782,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_29",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/11791.jpg",
+        "image_path": "archive_processed/cats/unclassified/11791.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/11791_thumb.jpg",
+        "name": "Rescue #29",
+        "price": 5447,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_30",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/9122.jpg",
+        "image_path": "archive_processed/cats/unclassified/9122.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/9122_thumb.jpg",
+        "name": "Rescue #30",
+        "price": 11186,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_31",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/4298.jpg",
+        "image_path": "archive_processed/cats/unclassified/4298.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/4298_thumb.jpg",
+        "name": "Rescue #31",
+        "price": 6252,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_32",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/4668.jpg",
+        "image_path": "archive_processed/cats/unclassified/4668.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/4668_thumb.jpg",
+        "name": "Rescue #32",
+        "price": 5663,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_33",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/9469.jpg",
+        "image_path": "archive_processed/cats/unclassified/9469.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/9469_thumb.jpg",
+        "name": "Rescue #33",
+        "price": 11850,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_34",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/5127.jpg",
+        "image_path": "archive_processed/cats/unclassified/5127.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/5127_thumb.jpg",
+        "name": "Rescue #34",
+        "price": 5489,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_35",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/4603.jpg",
+        "image_path": "archive_processed/cats/unclassified/4603.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/4603_thumb.jpg",
+        "name": "Rescue #35",
+        "price": 7461,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_36",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/4200.jpg",
+        "image_path": "archive_processed/cats/unclassified/4200.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/4200_thumb.jpg",
+        "name": "Rescue #36",
+        "price": 7408,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_37",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/500.jpg",
+        "image_path": "archive_processed/cats/unclassified/500.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/500_thumb.jpg",
+        "name": "Rescue #37",
+        "price": 7189,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_38",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/2587.jpg",
+        "image_path": "archive_processed/cats/unclassified/2587.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/2587_thumb.jpg",
+        "name": "Rescue #38",
+        "price": 9432,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_39",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/7340.jpg",
+        "image_path": "archive_processed/cats/unclassified/7340.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/7340_thumb.jpg",
+        "name": "Rescue #39",
+        "price": 3505,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_40",
+        "species": "Cat",
+        "breed": "Unclassified",
+        "original_path": "archive/PetImages/Cat/1849.jpg",
+        "image_path": "archive_processed/cats/unclassified/1849.jpg",
+        "thumbnail_path": "archive_processed/cats/unclassified/1849_thumb.jpg",
+        "name": "Rescue #40",
+        "price": 7098,
+        "owner": {
+            "name": "SmartPaws Archive Rescue",
+            "phone": "91-9876543210",
+            "location": "Local Shelter, India"
+        }
+    },
+    {
+        "id": "arch_41",
+        "species": "Dog",
+        "breed": "Beagle",
+        "original_path": "frontend/public/pets_dataset/Beagle/Beagle_1.jpg",
+        "image_path": "archive_processed/dogs/Beagle/Beagle_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Beagle/Beagle_1_thumb.jpg",
+        "name": "Beagle Buddy",
+        "price": 39691,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_42",
+        "species": "Dog",
+        "breed": "Beagle",
+        "original_path": "frontend/public/pets_dataset/Beagle/Beagle_10.jpg",
+        "image_path": "archive_processed/dogs/Beagle/Beagle_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Beagle/Beagle_10_thumb.jpg",
+        "name": "Beagle Buddy",
+        "price": 33070,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_43",
+        "species": "Dog",
+        "breed": "Boxer",
+        "original_path": "frontend/public/pets_dataset/Boxer/Boxer_1.jpg",
+        "image_path": "archive_processed/dogs/Boxer/Boxer_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Boxer/Boxer_1_thumb.jpg",
+        "name": "Boxer Buddy",
+        "price": 10925,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_44",
+        "species": "Dog",
+        "breed": "Boxer",
+        "original_path": "frontend/public/pets_dataset/Boxer/Boxer_10.jpg",
+        "image_path": "archive_processed/dogs/Boxer/Boxer_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Boxer/Boxer_10_thumb.jpg",
+        "name": "Boxer Buddy",
+        "price": 38504,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_45",
+        "species": "Dog",
+        "breed": "Bulldog",
+        "original_path": "frontend/public/pets_dataset/Bulldog/Bulldog_1.jpg",
+        "image_path": "archive_processed/dogs/Bulldog/Bulldog_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Bulldog/Bulldog_1_thumb.jpg",
+        "name": "Bulldog Buddy",
+        "price": 25251,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_46",
+        "species": "Dog",
+        "breed": "Bulldog",
+        "original_path": "frontend/public/pets_dataset/Bulldog/Bulldog_10.jpg",
+        "image_path": "archive_processed/dogs/Bulldog/Bulldog_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Bulldog/Bulldog_10_thumb.jpg",
+        "name": "Bulldog Buddy",
+        "price": 14782,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_47",
+        "species": "Dog",
+        "breed": "Dachshund",
+        "original_path": "frontend/public/pets_dataset/Dachshund/Dachshund_1.jpg",
+        "image_path": "archive_processed/dogs/Dachshund/Dachshund_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Dachshund/Dachshund_1_thumb.jpg",
+        "name": "Dachshund Buddy",
+        "price": 13507,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_48",
+        "species": "Dog",
+        "breed": "Dachshund",
+        "original_path": "frontend/public/pets_dataset/Dachshund/Dachshund_10.jpg",
+        "image_path": "archive_processed/dogs/Dachshund/Dachshund_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Dachshund/Dachshund_10_thumb.jpg",
+        "name": "Dachshund Buddy",
+        "price": 39625,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_49",
+        "species": "Dog",
+        "breed": "German Shepherd",
+        "original_path": "frontend/public/pets_dataset/German_Shepherd/German Shepherd_1.jpg",
+        "image_path": "archive_processed/dogs/German Shepherd/German Shepherd_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/German Shepherd/German Shepherd_1_thumb.jpg",
+        "name": "German Shepherd Buddy",
+        "price": 34933,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_50",
+        "species": "Dog",
+        "breed": "German Shepherd",
+        "original_path": "frontend/public/pets_dataset/German_Shepherd/German Shepherd_10.jpg",
+        "image_path": "archive_processed/dogs/German Shepherd/German Shepherd_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/German Shepherd/German Shepherd_10_thumb.jpg",
+        "name": "German Shepherd Buddy",
+        "price": 17099,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_51",
+        "species": "Dog",
+        "breed": "Golden Retriever",
+        "original_path": "frontend/public/pets_dataset/Golden_Retriever/Golden Retriever_1.jpg",
+        "image_path": "archive_processed/dogs/Golden Retriever/Golden Retriever_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Golden Retriever/Golden Retriever_1_thumb.jpg",
+        "name": "Golden Retriever Buddy",
+        "price": 13542,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_52",
+        "species": "Dog",
+        "breed": "Golden Retriever",
+        "original_path": "frontend/public/pets_dataset/Golden_Retriever/Golden Retriever_10.jpg",
+        "image_path": "archive_processed/dogs/Golden Retriever/Golden Retriever_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Golden Retriever/Golden Retriever_10_thumb.jpg",
+        "name": "Golden Retriever Buddy",
+        "price": 23109,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_53",
+        "species": "Dog",
+        "breed": "Labrador Retriever",
+        "original_path": "frontend/public/pets_dataset/Labrador_Retriever/Labrador Retriever_1.jpg",
+        "image_path": "archive_processed/dogs/Labrador Retriever/Labrador Retriever_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Labrador Retriever/Labrador Retriever_1_thumb.jpg",
+        "name": "Labrador Retriever Buddy",
+        "price": 30523,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_54",
+        "species": "Dog",
+        "breed": "Labrador Retriever",
+        "original_path": "frontend/public/pets_dataset/Labrador_Retriever/Labrador Retriever_10.jpg",
+        "image_path": "archive_processed/dogs/Labrador Retriever/Labrador Retriever_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Labrador Retriever/Labrador Retriever_10_thumb.jpg",
+        "name": "Labrador Retriever Buddy",
+        "price": 15001,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_55",
+        "species": "Dog",
+        "breed": "Poodle",
+        "original_path": "frontend/public/pets_dataset/Poodle/Poodle_1.jpg",
+        "image_path": "archive_processed/dogs/Poodle/Poodle_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Poodle/Poodle_1_thumb.jpg",
+        "name": "Poodle Buddy",
+        "price": 15972,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_56",
+        "species": "Dog",
+        "breed": "Poodle",
+        "original_path": "frontend/public/pets_dataset/Poodle/Poodle_10.jpg",
+        "image_path": "archive_processed/dogs/Poodle/Poodle_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Poodle/Poodle_10_thumb.jpg",
+        "name": "Poodle Buddy",
+        "price": 13211,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_57",
+        "species": "Dog",
+        "breed": "Rottweiler",
+        "original_path": "frontend/public/pets_dataset/Rottweiler/Rottweiler_1.jpg",
+        "image_path": "archive_processed/dogs/Rottweiler/Rottweiler_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Rottweiler/Rottweiler_1_thumb.jpg",
+        "name": "Rottweiler Buddy",
+        "price": 40649,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_58",
+        "species": "Dog",
+        "breed": "Rottweiler",
+        "original_path": "frontend/public/pets_dataset/Rottweiler/Rottweiler_10.jpg",
+        "image_path": "archive_processed/dogs/Rottweiler/Rottweiler_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Rottweiler/Rottweiler_10_thumb.jpg",
+        "name": "Rottweiler Buddy",
+        "price": 27413,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_59",
+        "species": "Dog",
+        "breed": "Yorkshire Terrier",
+        "original_path": "frontend/public/pets_dataset/Yorkshire_Terrier/Yorkshire Terrier_1.jpg",
+        "image_path": "archive_processed/dogs/Yorkshire Terrier/Yorkshire Terrier_1.jpg",
+        "thumbnail_path": "archive_processed/dogs/Yorkshire Terrier/Yorkshire Terrier_1_thumb.jpg",
+        "name": "Yorkshire Terrier Buddy",
+        "price": 32888,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    },
+    {
+        "id": "arch_60",
+        "species": "Dog",
+        "breed": "Yorkshire Terrier",
+        "original_path": "frontend/public/pets_dataset/Yorkshire_Terrier/Yorkshire Terrier_10.jpg",
+        "image_path": "archive_processed/dogs/Yorkshire Terrier/Yorkshire Terrier_10.jpg",
+        "thumbnail_path": "archive_processed/dogs/Yorkshire Terrier/Yorkshire Terrier_10_thumb.jpg",
+        "name": "Yorkshire Terrier Buddy",
+        "price": 37643,
+        "owner": {
+            "name": "Verified Breeder",
+            "phone": "91-8887776665",
+            "location": "Mumbai, India"
+        }
+    }
+]
